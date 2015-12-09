@@ -1,4 +1,4 @@
-== Mission ==
+''Mission''
 
 Ensure that MPI has the features necessary to facilitate efficient hybrid programming
 
