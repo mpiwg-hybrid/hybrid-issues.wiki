@@ -16,6 +16,10 @@ Investigate support for MPI communication involving accelerators
 Investigate improved compatibility/efficiency for multithreaded MPI communication
  * MPI + [Pthreads, OpenMP, C/C++ threading, TBB, ...]
 
+**Active Topics**
+
+ * Accerator pready/parrived: https://github.com/mpi-forum/mpi-standard/pull/264
+
 **Mailing List**
 
 mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org -- [Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-hybridpm)
