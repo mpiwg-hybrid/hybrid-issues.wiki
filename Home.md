@@ -18,8 +18,7 @@ Investigate improved compatibility/efficiency for multithreaded MPI communicatio
 
 **Mailing List**
 
-mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org
-[Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpi-forum)
+mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org -- [Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-hybridpm)
 
 **Telecon Information**
 
