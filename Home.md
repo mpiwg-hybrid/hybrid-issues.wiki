@@ -1,27 +1,25 @@
+Ensure that MPI has the features necessary to facilitate efficient hybrid and accelerator programming.
+
 **Mission**
 
-Ensure that MPI has the features necessary to facilitate efficient hybrid programming
+HPC system node architectures are trending toward large numbers of cores/CPUs, as well as accelerators such as GPUs. To make better use of shared resources within a node and to program accelerators, users have turned to hybrid programming that combines MPI with a node-level and data parallel programming models. The goal of this working group is to improve the programmability and performance of MPI+X usage models
 
 **Goals**
 
-Investigate what changes are needed in MPI to better support:
+Investigate support for MPI communication involving accelerators
+ * Hybrid programming of MPI + [CUDA, HIP, DPC++, ...]
+ * Host-initiated communication with accelerator memory
+ * Host-setup with accelerator triggering
+ * Host-setup, enqueued on a stream or queue
+ * Accelerator-initiated communication
 
-Traditional thread interfaces (e.g., Pthreads, OpenMP)
-Emerging interfaces (like TBB, OpenCL, CUDA, and Ct)
-PGAS (UPC, CAF, etc.)
-
-**Summary**
-
-Parallel computers are increasingly being built with nodes comprising large numbers of cores that include regular CPUs as well as accelerators such as Cell or GPGPUs. To make better use of shared memory and other resources within a node or address space, users may want to use a hybrid programming model that uses MPI for communicating between nodes or address spaces and some other programming model (X) within the node or address space. Various options for X at present include OpenMP, Pthreads, PGAS languages (UPC, CoArray? Fortran), Intel TBB, Cilk, CUDA, OpenCL, and Intel Ct.
-
-In general, we anticipate proposals from this committee to lead to changes to the external interfaces chapter. In preparation for those changes, the External Interfaces Chapter Committee has prepared an update of the chapter that covers minor grammatical fixes.
+Investigate improved compatibility/efficiency for multithreaded MPI communication
+ * MPI + [Pthreads, OpenMP, C/C++ threading, TBB, ...]
 
 **Mailing List**
 
-A lot of discussion about the proposals in the Hybrid programming models working group takes place on the working group mailing list: mpi3-hybridpm (at) lists (dot) mpi-forum (dot) org. You can subscribe to this list  here.
+mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org [Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpi-forum)
 
 **Telecon Information**
 
-Biweekly webexes are held, typically at 11am US Central time on Mondays.
-
- Click [this link](https://cisco.webex.com/ciscosales/j.php?MTID=m4b603cc2f04585a57fccc7d0a3d69c1d) to join the webex at the meeting time. If prompted, the password is "hybrid".
+Check back soon for meeting information.
