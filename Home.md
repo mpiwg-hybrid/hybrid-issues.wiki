@@ -20,6 +20,11 @@ Investigate improved compatibility/efficiency for multithreaded MPI communicatio
 
  * Accerator pready/parrived: https://github.com/mpi-forum/mpi-standard/pull/264
 
+**Chairs**
+
+ * James Dinan, NVIDIA
+ * Pavan Balaji, Argonne National Laboratory
+
 **Mailing List**
 
 mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org -- [Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-hybridpm)
