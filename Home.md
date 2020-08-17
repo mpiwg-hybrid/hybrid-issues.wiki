@@ -2,7 +2,7 @@ Ensure that MPI has the features necessary to facilitate efficient hybrid and ac
 
 **Mission**
 
-HPC system node architectures are trending toward large numbers of cores/CPUs, as well as accelerators such as GPUs. To make better use of shared resources within a node and to program accelerators, users have turned to hybrid programming that combines MPI with a node-level and data parallel programming models. The goal of this working group is to improve the programmability and performance of MPI+X usage models
+HPC node architectures are trending toward large numbers of cores/CPUs, as well as accelerators such as GPUs. To make better use of shared resources within a node and to program accelerators, users have turned to hybrid programming that combines MPI with a node-level and data parallel programming models. The goal of this working group is to improve the programmability and performance of MPI+X usage models
 
 **Goals**
 
@@ -18,7 +18,8 @@ Investigate improved compatibility/efficiency for multithreaded MPI communicatio
 
 **Mailing List**
 
-mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org [Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpi-forum)
+mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org
+[Subscribe](https://lists.mpi-forum.org/mailman/listinfo/mpi-forum)
 
 **Telecon Information**
 
