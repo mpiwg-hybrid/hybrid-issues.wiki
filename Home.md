@@ -35,6 +35,10 @@ The HACC WG is currently sharing a meeting time with the Persistence WG.
 
 Wednesdays, 10:00 AM - 11:00 AM ET
 
+Meeting Link: https://tennessee.zoom.us/j/91925030900?pwd=UjlXek5pUnpmL3RuWG5xemNuSHdsUT09 <br />
+Password: 136803
+
+
 **Slides from Meetings**
 
 https://github.com/mpiwg-hybrid/hybrid-issues/tree/master/slides
