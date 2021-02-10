@@ -41,14 +41,15 @@ Upcoming meeting topics and speakers, somewhat sorted based on the order in whic
 1. Callback-based Completion Notification (Joseph Schuchart and Joachim Protze)
    * _Fibers are not (P)Threads: The Case for Loose Coupling of Asynchronous Programming Models and MPI Through Continuations_ [EuroMPI ‘20]
    * _MPI Detach - Asynchronous Local Completion_ [EuroMPI ‘20]
-2. CUDA Streams and Graphs (Stephen Jones, NVIDIA)
-3. HIP Streams (AMD Speaker)
-4. OneAPI (Intel Speaker)
+2. CUDA Streams and Graphs, GPUDirect Async, GPUDirect Verbs (Stephen Jones, NVIDIA)
+3. HIP Streams, Stream triggered comms (AMD Speaker)
+4. OneAPI, libfabric (HMEM) (Intel Speaker)
 3. Olga Pearce – GPU communication bottlenecks @LLNL (e.g. COMB)
 4. Ryan Grant – Challenges for applications
    * E.g. Determining how MPI library will handle GPU communications
 5. Jim Dinan – NCCL and NVSHMEM: GPU Comms Best Practices
 6. Pavan Balaji – Proposal to pass stream to MPI
+7. User Defined Memory Regions (UMR) (Mellanox Speaker)
 
 1. ECP Recap - Feedback from ECP discussions (Ryan Grant and others)
 
