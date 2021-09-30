@@ -56,7 +56,3 @@ Upcoming meeting topics and speakers, somewhat sorted based on the order in whic
 **Past Topics**
 
 1. Kickoff and Stream-Based Communication Discussion (Jim Dinan) [[slides](https://github.com/mpiwg-hybrid/hybrid-issues/blob/master/slides/2020-02-12%20--%20WG%20Kickoff%20(Jim%20Dinan).pdf)]
-
-**Slides from Meetings**
-
-https://github.com/mpiwg-hybrid/hybrid-issues/tree/master/slides
