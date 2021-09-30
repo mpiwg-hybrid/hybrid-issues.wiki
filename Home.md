@@ -14,7 +14,7 @@ Investigate improved compatibility/efficiency for multithreaded MPI communicatio
 
 ## Chairs
 
- * James Dinan, NVIDIA
+ * James Dinan -- jdinan (at) nvidia (dot) com
 
 ## Mailing List
 
