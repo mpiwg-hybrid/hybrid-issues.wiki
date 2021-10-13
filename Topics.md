@@ -1,6 +1,6 @@
 ## Active Topics for MPI 4.1
 
-* Accelerator bindings for pready/parrived (Jim Dinan) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
+* Accelerator bindings for partitioned communication (Jim Dinan) [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4)
 * Accelerator info keys (Jim Dinan) [#3](https://github.com/mpiwg-hybrid/hybrid-issues/issues/3)
 * Completion Callbacks (Joseph Schuchart)
 * Clarification of thread ordering rules (Dan Holmes and Joseph Schuchart) [#117](https://github.com/mpi-forum/mpi-issues/issues/117)
