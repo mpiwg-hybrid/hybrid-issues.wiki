@@ -3,7 +3,7 @@
 * Accelerator pready/parrived (Jim Dinan) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
 * Accelerator info keys (Jim Dinan) [#3](https://github.com/mpiwg-hybrid/hybrid-issues/issues/3)
 * Completion Callbacks (Joseph Schuchart)
-* Clarification of thread ordering rules [#117](https://github.com/mpi-forum/mpi-issues/issues/117)
+* Clarification of thread ordering rules (Dan Holmes and Joseph Schuchart) [#117](https://github.com/mpi-forum/mpi-issues/issues/117)
 * Stream/Graph Based MPI Operations (Jim Dinan)
 
 ## Upcoming Topics
