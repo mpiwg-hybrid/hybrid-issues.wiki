@@ -5,6 +5,7 @@
 * Completion Callbacks (Joseph Schuchart)
 * Clarification of thread ordering rules (Dan Holmes and Joseph Schuchart) [#117](https://github.com/mpi-forum/mpi-issues/issues/117)
 * Stream/Graph Based MPI Operations (Jim Dinan)
+* Partitioned buffer preparation (`MPI_Pbuf_prepare`)
 
 ## Upcoming Topics
 
