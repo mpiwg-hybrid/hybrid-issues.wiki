@@ -1,8 +1,10 @@
-## Active Proposals for MPI 4.1
+## Active Topics for MPI 4.1
 
 * Accelerator pready/parrived (Jim Dinan) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
+* Accelerator info keys (Jim Dinan) [#3]
 * Completion Callbacks (Joseph Schuchart)
-* Clarification of thread ordering rules
+* Clarification of thread ordering rules [#117](https://github.com/mpi-forum/mpi-issues/issues/117)
+* Stream/Graph Based MPI Operations (Jim Dinan)
 
 ## Upcoming Topics
 
