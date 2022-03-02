@@ -27,3 +27,13 @@ The HACC WG is currently sharing a meeting time with the Persistence WG.
 Wednesdays, 10:00 AM - 11:00 AM ET
 
 Meeting details and recordings are available [here](https://github.com/mpiwg-hybrid/mpi-standard/wiki).
+
+## Active Topics
+
+1. Continuations proposal #6
+1. Clarification of thread ordering rules #117
+1. Integration with accelerator programming models:
+   1. Accelerator info keys #3
+   1. Stream/Graph Based MPI Operations #5
+   1. Accelerator bindings for partitioned communication #4
+   1. Partitioned communication buffer preparation (shared with Persistence WG) #264
