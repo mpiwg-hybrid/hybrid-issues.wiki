@@ -37,3 +37,18 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
    1. Stream/Graph Based MPI Operations [#5](https://github.com/mpiwg-hybrid/hybrid-issues/issues/5)
    1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4)
    1. Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
+
+## Meeting Schedule
+
+* 4/13 - Persistent/CC WG
+* 4/20 - HACC WG
+* 4/27 - Canceled (Salishan)
+* 5/04 - Persistent/CC WG
+* 5/11 - HACC WG
+* 5/18 - Persistent/CC WG
+* 5/25 - Canceled (MPI Forum)
+* 6/01 - HACC WG
+* 6/08 - HACC WG
+* 6/15 - Persistent/CC WG
+* 6/22 - HACC WG
+* 6/29 - Persistent/CC WG
