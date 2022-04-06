@@ -41,14 +41,14 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 ## Meeting Schedule
 
 * 4/13 - Persistent/CC WG
-* 4/20 - HACC WG
-* 4/27 - Canceled (Salishan)
+* 4/20 - HACC WG - Accelerator info keys (Jim Dinan)
+* 4/27 - WG Canceled (Salishan)
 * 5/04 - Persistent/CC WG
-* 5/11 - HACC WG
+* 5/11 - HACC WG - Thread ordering rules (Dan Holmes)
 * 5/18 - Persistent/CC WG
-* 5/25 - Canceled (MPI Forum)
-* 6/01 - HACC WG
-* 6/08 - HACC WG
+* 5/25 - WG Canceled (MPI Forum) - TBD, WG Meeting?
+* 6/01 - HACC WG - Accelerator bindings for partitioned communication (Jim Dinan and Maria Garzaran)
+* 6/08 - HACC WG - Stream and graph triggered operations (Jim Dinan)
 * 6/15 - Persistent/CC WG
-* 6/22 - HACC WG
+* 6/22 - HACC WG - Continuations (Joseph Schuchart)
 * 6/29 - Persistent/CC WG
