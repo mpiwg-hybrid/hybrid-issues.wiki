@@ -50,5 +50,5 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 6/01 - HACC WG - Accelerator bindings for partitioned communication (Jim Dinan and Maria Garzaran)
 * 6/08 - HACC WG - Stream and graph triggered operations (Jim Dinan)
 * 6/15 - Persistent/CC WG
-* 6/22 - HACC WG
+* 6/22 - HACC WG - MPIX_Stream Work (Hui Zhou)
 * 6/29 - Persistent/CC WG
