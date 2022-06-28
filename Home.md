@@ -51,10 +51,10 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 6/08 - HACC WG - Stream and graph triggered operations (Jim Dinan)
 * 6/15 - Persistent/CC WG
 * 6/22 - HACC WG - MPIX_Stream Work (Hui Zhou)
-* 6/29 - Persistent/CC WG
+* 6/29 - HACC WG - MPIX_Stream Work Part II (Hui Zhou)
 * 7/6 - HACC WG - Async MPI Operations (Quincey Koziol)
 * 7/13 - Persistence/CC WG
-* 7/20 - HACC WG - MPIX_Stream Work Part II (Hui Zhou)
+* 7/20 - HACC WG
 * 7/27 - Persistence/CC WG
 * 8/3 - HACC WG
 * 8/10 – Persistence/CC WG
