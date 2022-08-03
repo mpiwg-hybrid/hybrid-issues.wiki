@@ -56,7 +56,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 7/13 - Persistence/CC WG
 * 7/20 - HACC WG - Error Handling in Continuations (Joseph Schuchart)
 * 7/27 - Persistence/CC WG
-* 8/3 - HACC WG - Async MPI Operations (Quincey Koziol)
+* 8/3 - HACC WG - Accelerator Info (Jim), Async MPI Operations (Quincey Koziol)
 * 8/10 – Persistence/CC WG
 * 8/17 – Persistence/CC WG
 * 8/24 - HACC WG
