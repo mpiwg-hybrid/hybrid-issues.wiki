@@ -61,3 +61,11 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 8/17 – Persistence/CC WG
 * 8/24 - HACC WG
 * 8/31 – Persistence/CC WG
+* 9/7 – HACC
+* 9/14 – Persistence
+* 9/21 – Persistence (NVIDIA GTC and UCX Workshop)
+* 9/28 – No meeting (MPI Forum Meeting)
+* 10/5 – HACC
+* 10/12 – Persistence
+* 10/19 – HACC
+* 10/26 – Persistence
