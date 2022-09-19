@@ -37,6 +37,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
    1. Stream/Graph Based MPI Operations [#5](https://github.com/mpiwg-hybrid/hybrid-issues/issues/5)
    1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4)
    1. Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
+1. Asynchronous operations (https://github.com/mpi-forum/mpi-issues/issues/585)
 
 ## Meeting Schedule
 
