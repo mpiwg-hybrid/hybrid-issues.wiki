@@ -33,7 +33,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 1. Continuations proposal [#6](https://github.com/mpiwg-hybrid/hybrid-issues/issues/6)
 1. Clarification of thread ordering rules [#117](https://github.com/mpi-forum/mpi-issues/issues/117)
 1. Integration with accelerator programming models:
-   1. Accelerator info keys [#3](https://github.com/mpiwg-hybrid/hybrid-issues/issues/3)
+   1. Accelerator info keys [#3](https://github.com/mpiwg-hybrid/hybrid-issues/issues/3)[#714](https://github.com/mpi-forum/mpi-standard/pull/714)
    1. Stream/Graph Based MPI Operations [#5](https://github.com/mpiwg-hybrid/hybrid-issues/issues/5)
    1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4)
    1. Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
