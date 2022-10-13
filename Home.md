@@ -68,5 +68,5 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 9/28 – No meeting (MPI Forum Meeting)
 * 10/5 – HACC - MPIX_Queue Proposal (Naveen Ravi)
 * 10/12 – Persistence
-* 10/19 – HACC
+* 10/19 – HACC - MPIX_Queue Proposal Wrap Up (Naveen Ravi) and MPI Forum Review
 * 10/26 – Persistence
