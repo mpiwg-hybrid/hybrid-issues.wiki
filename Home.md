@@ -70,3 +70,12 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 10/12 – Persistence
 * 10/19 – HACC - MPIX_Queue Proposal Wrap Up (Naveen Ravi) and MPI Forum Review
 * 10/26 – Persistence
+* 11/2 – HACC
+* 11/9 – Persistence
+* 11/16 – Canceled (Supercomputing)
+* 11/23 – HACC WG
+* 11/30 – Persistence WG
+* 12/7 – MPI Forum Meeting
+* 12/14 – HACC WG
+* 12/21 – Persistence WG
+* 12/28 – HACC WG
