@@ -41,41 +41,16 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 ## Meeting Schedule
 
-* 12/28 – HACC WG
-* 12/21 – Persistence WG
-* 12/14 – HACC WG
-* 12/7 – MPI Forum Meeting
-* 11/30 – Persistence WG
-* 11/23 – HACC WG
-* 11/16 – Canceled (Supercomputing)
-* 11/9 – Persistence
-* 11/2 – HACC
-* 10/26 – Persistence
-* 10/19 – HACC - MPIX_Queue Proposal Wrap Up (Naveen Ravi) and MPI Forum Review
-* 10/12 – Persistence
-* 10/5 – HACC - MPIX_Queue Proposal (Naveen Ravi)
-* 9/28 – No meeting (MPI Forum Meeting)
-* 9/21 – Persistence (NVIDIA GTC and UCX Workshop)
-* 9/14 – Persistence
-* 9/7 – HACC
-* 8/31 – Persistence/CC WG
-* 8/24 - HACC WG
-* 8/17 – Persistence/CC WG
-* 8/10 – Persistence/CC WG
-* 8/3 - HACC WG - Accelerator Info (Jim), Async MPI Operations (Quincey Koziol)
-* 7/27 - Persistence/CC WG
-* 7/20 - HACC WG - Error Handling in Continuations (Joseph Schuchart)
-* 7/13 - Persistence/CC WG
-* 7/6 - HACC WG - Async MPI Operations (Quincey Koziol)
-* 6/29 - HACC WG - MPIX_Stream Work Part II (Hui Zhou)
-* 6/22 - HACC WG - MPIX_Stream Work (Hui Zhou)
-* 6/15 - Persistent/CC WG
-* 6/08 - HACC WG - Stream and graph triggered operations (Jim Dinan)
-* 6/01 - HACC WG - Accelerator bindings for partitioned communication (Jim Dinan and Maria Garzaran)
-* 5/25 - WG Canceled (MPI Forum) - TBD, WG Meeting?
-* 5/18 - Persistent/CC WG
-* 5/11 - HACC WG - Continuations (Joseph Schuchart)
-* 5/04 - Persistent/CC WG
-* 4/27 - WG Canceled (Salishan)
-* 4/20 - HACC WG - Accelerator info keys (Jim Dinan)
-* 4/13 - Persistent/CC WG
+* 1/11 - HACC WG
+* 1/18 - Persistence WG
+* 1/25 - HACC WG
+* 2/1 - Persistence WG
+* 2/8 - HACC WG
+* 2/15 - HACC WG
+* 2/22 - Persistence WG
+* 3/1 - HACC WG
+* 3/8 - HACC WG
+* 3/15 - Persistence WG
+* 3/22 - HACC WG
+* 3/29 - Persistence WG
+* 4/1 - MPI Forum
