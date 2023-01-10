@@ -39,7 +39,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
    1. Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
 1. Asynchronous operations [#585](https://github.com/mpi-forum/mpi-issues/issues/585)
 
-## Meeting Schedule
+## 2023 Meeting Schedule
 
 * 1/11 - HACC WG
 * 1/18 - Persistence WG
