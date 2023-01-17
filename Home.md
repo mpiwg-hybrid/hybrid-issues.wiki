@@ -50,7 +50,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 2/22 - Persistence WG
 * 3/1 - HACC WG
 * 3/8 - HACC WG
-* 3/15 - Persistence WG
+* 3/15 - No Meeting -- MPI Forum
 * 3/22 - HACC WG
 * 3/29 - Persistence WG
 * 4/1 - MPI Forum
