@@ -41,16 +41,9 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 ## 2023 Meeting Schedule
 
-* 1/11 - HACC WG
-* 1/18 - Persistence WG
-* 1/25 - HACC WG
-* 2/1 - No Meeting -- MPI Forum
-* 2/8 - No Meeting -- MPI Forum
-* 2/15 - HACC WG
-* 2/22 - Persistence WG
-* 3/1 - HACC WG
-* 3/8 - HACC WG
-* 3/15 - No Meeting -- MPI Forum
-* 3/22 - HACC WG
-* 3/29 - Persistence WG
-* 4/1 - MPI Forum
+* 4/23 -- Joseph Schuchart - Continuations
+* 5/3 -- MPI Forum (No meeting)
+* 5/10 -- Naveen Ravichandrasekaran - MPI Queues
+* 5/17 -- Rohit Zambre - Memory allocation kinds side document
+* 5/24 -- ISC (No meeting)
+* 5/31 -- Quincey Koziol - Truly async MPI operations
