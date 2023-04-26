@@ -41,7 +41,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 ## 2023 Meeting Schedule
 
-* 4/23 -- Joseph Schuchart - Continuations
+* 4/26 -- Joseph Schuchart - Continuations
 * 5/3 -- MPI Forum (No meeting)
 * 5/10 -- Naveen Ravichandrasekaran - MPI Queues
 * 5/17 -- Rohit Zambre - Memory allocation kinds side document
