@@ -43,7 +43,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 * 4/26 -- Joseph Schuchart - Continuations
 * 5/3 -- MPI Forum (No meeting)
-* 5/10 -- Naveen Ravichandrasekaran - MPI Queues
+* 5/10 -- Open
 * 5/17 -- Rohit Zambre - Memory allocation kinds side document
 * 5/24 -- ISC (No meeting)
 * 5/31 -- Quincey Koziol - Truly async MPI operations
