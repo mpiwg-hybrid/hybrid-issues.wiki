@@ -47,3 +47,11 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 5/17 -- Rohit Zambre - Memory allocation kinds side document
 * 5/24 -- ISC (No meeting)
 * 5/31 -- Quincey Koziol - Truly async MPI operations
+* 6/7 -- Open
+* 6/14 -- Open
+* 6/21 -- Open
+* 6/28 -- Open
+* 7/5 -- Open
+* 7/12 -- Open
+* 7/19 -- Open
+* 7/26 -- Open
