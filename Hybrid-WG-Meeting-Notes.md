@@ -1,6 +1,6 @@
 ## Notes from Meetings
 
-* [[2023-06-07 - Async MPI Operations]]
+* [[2023-06-07 Async MPI Operations]]
 * [[01-26-2022]]
 * [[12-15-2021]]
 * [[12-01-2021]]
