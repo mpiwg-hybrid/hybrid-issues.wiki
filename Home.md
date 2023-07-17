@@ -53,5 +53,5 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 6/28 -- Open
 * 7/5 -- Open
 * 7/12 -- MPI Forum (No meeting)
-* 7/19 -- Memory Allocation Kinds Side Document (Rohit)
-* 7/26 -- Open
+* 7/19 -- Open
+* 7/26 -- Memory Allocation Kinds Side Document (Rohit)
