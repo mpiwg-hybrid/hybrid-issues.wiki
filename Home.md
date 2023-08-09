@@ -57,6 +57,6 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 7/26 -- Memory Allocation Kinds Side Document (Rohit)
 * 8/2 -- Memory Allocation Kinds Side Document (Rohit)
 * 8/9 -- MPI Object Handles and GPUs (Edgar)
-* 8/16 -- Open (Jim OOO)
-* 8/23 -- Open
+* 8/16 -- No Meeting
+* 8/23 -- MPI Object Handles and GPUs (Edgar)
 * 8/30 -- Open
