@@ -30,33 +30,32 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 ## Active Topics
 
-1. Continuations proposal [#6](https://github.com/mpiwg-hybrid/hybrid-issues/issues/6)
+1. Continuations proposal [#6](https://github.com/mpiwg-hybrid/hybrid-issues/issues/6) (Joseph)
+1. Memory Allocation Kinds Side Document v2
+    - OpenMP (Edgar, Maria)
+    - OpenCL (Maria)
+    - Coherent Memory, std::par (Rohit)
+1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4) (Jim)
+1. File IO from GPUs (Edgar)
+1. Accelerator Synchronous MPI Operations [#11](https://github.com/mpiwg-hybrid/hybrid-issues/issues/11) (Need someone to drive)
+1. MPI Teams / Helper Threads (Joseph)
+
+## Backlog
+
 1. Clarification of thread ordering rules [#117](https://github.com/mpi-forum/mpi-issues/issues/117) (MPI 4.1)
 1. Integration with accelerator programming models:
-   1. Accelerator info keys [#3](https://github.com/mpiwg-hybrid/hybrid-issues/issues/3) [#714](https://github.com/mpi-forum/mpi-standard/pull/714) (MPI 4.1)
-   1. Accelerator Synchronous MPI Operations [#11](https://github.com/mpiwg-hybrid/hybrid-issues/issues/11)
-   1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4)
+   1. Accelerator info keys follow-on
+      - Memory allocation kind in MPI allocators (e.g. MPI_Win_allocate, MPI_Alloc_mem, etc.)
    1. Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
 1. Asynchronous operations [#585](https://github.com/mpi-forum/mpi-issues/issues/585)
 
-## 2023 Meeting Schedule
+## 2024 Meeting Schedule
 
-* 4/26 -- Joseph Schuchart - Continuations
-* 5/3 -- MPI Forum (No meeting)
-* 5/10 -- Open
-* 5/17 -- Rohit Zambre - Memory allocation kinds side document
-* 5/24 -- ISC (No meeting)
-* 5/31 -- Quincey Koziol - Truly async MPI operations
-* 6/7 -- Open
-* 6/14 -- Open
-* 6/21 -- Open
-* 6/28 -- Open
-* 7/5 -- Open
-* 7/12 -- MPI Forum (No meeting)
-* 7/19 -- Open
-* 7/26 -- Memory Allocation Kinds Side Document (Rohit)
-* 8/2 -- Memory Allocation Kinds Side Document (Rohit)
-* 8/9 -- MPI Object Handles and GPUs (Edgar)
-* 8/16 -- No Meeting
-* 8/23 -- MPI Object Handles and GPUs (Edgar)
-* 8/30 -- Open
+* 1/17 -- Planning Meeting
+* 1/31
+* 2/7 -- Memory Alloc Kinds (Rohit Zambre)
+* 2/14
+* 2/28
+* 3/6 -- Continuations (Joseph Schuchart)
+* 3/20 -- MPI Forum Meeting in Chicago
+* 3/27
