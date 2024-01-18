@@ -54,7 +54,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 1/17 -- Planning Meeting
 * 1/31
 * 2/7 -- Memory Alloc Kinds (Rohit Zambre)
-* 2/14
+* 2/14 -- Application use case for device-side continuations (Joachim Jenke)
 * 2/28
 * 3/6 -- Continuations (Joseph Schuchart)
 * 3/20 -- MPI Forum Meeting in Chicago
