@@ -52,7 +52,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 ## 2024 Meeting Schedule
 
 * 1/17 -- Planning Meeting
-* 1/31
+* 1/31 -- Canceled
 * 2/7 -- Memory Alloc Kinds (Rohit Zambre)
 * 2/14 -- Application use case for device-side continuations (Joachim Jenke)
 * 2/28
