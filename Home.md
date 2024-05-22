@@ -33,20 +33,20 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 1. Continuations proposal [#6](https://github.com/mpiwg-hybrid/hybrid-issues/issues/6) (Joseph)
 1. Memory Allocation Kinds Side Document v2
     - OpenMP (Edgar, Maria)
-    - OpenCL (Maria)
     - Coherent Memory, std::par (Rohit)
-1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4) (Jim)
-1. File IO from GPUs (Edgar)
+    - Backlog: OpenCL
+1. Accelerator bindings for partitioned communication [#4](https://github.com/mpiwg-hybrid/hybrid-issues/issues/4) (Ryan Grant et al.)
+    - Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
+1. File IO from GPUs (Edgar, topic shared with File IO WG)
 1. Accelerator Synchronous MPI Operations [#11](https://github.com/mpiwg-hybrid/hybrid-issues/issues/11) (Need someone to drive)
-1. MPI Teams / Helper Threads (Joseph)
 
 ## Backlog
 
+1. MPI Teams / Helper Threads (Joseph)
 1. Clarification of thread ordering rules [#117](https://github.com/mpi-forum/mpi-issues/issues/117) (MPI 4.1)
 1. Integration with accelerator programming models:
    1. Accelerator info keys follow-on
       - Memory allocation kind in MPI allocators (e.g. MPI_Win_allocate, MPI_Alloc_mem, etc.)
-   1. Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
 1. Asynchronous operations [#585](https://github.com/mpi-forum/mpi-issues/issues/585)
 
 ## 2024 Meeting Schedule
