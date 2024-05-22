@@ -51,13 +51,20 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 ## 2024 Meeting Schedule
 
-* 1/17 -- Planning Meeting
-* 1/31 -- Canceled
-* 2/7 -- Canceled
-* 2/14 -- Topic rescheduled to 3/27
-* 2/21 -- No Meeting
-* 2/28 -- Memory Alloc Kinds (Rohit Zambre)
-* 3/6 -- Continuations (Joseph Schuchart)
-* 3/13 -- Continuations (Joseph Schuchart)
-* 3/20 -- MPI Forum Meeting in Chicago
+* 8/28 -- Open
+* 8/14 -- Open
+* 7/31 -- Open
+* 7/17 -- Open
+* 7/3 -- Open
+* 6/19 -- Open
+
 * 3/27 -- Application use case for device-side continuations (Joachim Jenke)
+* 3/20 -- MPI Forum Meeting in Chicago
+* 3/13 -- Continuations (Joseph Schuchart)
+* 3/6 -- Continuations (Joseph Schuchart)
+* 2/28 -- Memory Alloc Kinds (Rohit Zambre)
+* 2/21 -- No Meeting
+* 2/14 -- Topic rescheduled to 3/27
+* 2/7 -- Canceled
+* 1/31 -- Canceled
+* 1/17 -- Planning Meeting
