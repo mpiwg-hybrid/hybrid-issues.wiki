@@ -24,7 +24,7 @@ mpiwg-hybridpm (at) lists (dot) mpi-forum (dot) org -- [Subscribe](https://lists
 
 The HACC WG is currently sharing a meeting time with the Persistence WG.
 
-Wednesdays, 10:00 AM - 11:00 AM ET
+We meet every two weeks on Wednesdays at 10:00 AM - 11:00 AM ET
 
 Meeting details and recordings are available [here](https://github.com/mpiwg-hybrid/mpi-standard/wiki).
 
