@@ -43,6 +43,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 ## Backlog
 
 1. MPI Teams / Helper Threads (Joseph)
+   - MPI Teams proposal: https://github.com/mpi-forum/mpi-forum-historic/issues/217 ([PDF](https://github.com/mpi-forum/mpi-forum-historic/raw/master/attachments/217/mpi3-ticket217-ei-2-alt.pdf))
 1. Clarification of thread ordering rules [#117](https://github.com/mpi-forum/mpi-issues/issues/117) (MPI 4.1)
 1. Integration with accelerator programming models:
    1. Accelerator info keys follow-on
