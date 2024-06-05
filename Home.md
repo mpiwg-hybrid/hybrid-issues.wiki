@@ -56,7 +56,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 8/14 -- Open
 * 7/31 -- Open
 * 7/17 -- Open
-* 7/3 -- Open
+* 7/3 -- Partitioned Communication [Ryan Grant]
 * 6/19 -- Open
 * 6/5 -- Open
 
