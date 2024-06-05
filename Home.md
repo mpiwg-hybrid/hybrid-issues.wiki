@@ -58,6 +58,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 7/17 -- Open
 * 7/3 -- Open
 * 6/19 -- Open
+* 6/5 -- Open
 
 * 3/27 -- Application use case for device-side continuations (Joachim Jenke)
 * 3/20 -- MPI Forum Meeting in Chicago
