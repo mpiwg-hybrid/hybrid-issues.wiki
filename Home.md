@@ -57,7 +57,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 7/31 -- Open
 * 7/17 -- Open
 * 7/3 -- Partitioned Communication [Ryan Grant]
-* 6/19 -- Open
+* 6/19 -- US Juneteenth Holiday
 * 6/5 -- Open
 
 * 3/27 -- Application use case for device-side continuations (Joachim Jenke)
