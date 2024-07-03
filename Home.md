@@ -54,9 +54,9 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 * 8/28 -- Open
 * 8/14 -- Open
-* 7/31 -- Open
+* 7/31 -- Partitioned Communication [Ryan Grant]
 * 7/17 -- Open
-* 7/3 -- Partitioned Communication [Ryan Grant]
+* 7/3 -- Canceled
 * 6/19 -- US Juneteenth Holiday
 * 6/5 -- Open
 
