@@ -53,7 +53,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 ## 2024 Meeting Schedule
 
 * 8/28 -- Open
-* 8/14 -- GPU Triggering APIs for MPI+X Communication [Patrick Bridges]
+* 8/14 -- [GPU Triggering APIs for MPI+X Communication](https://arxiv.org/abs/2406.05594) [Patrick Bridges]
 * 7/31 -- Partitioned Communication [Ryan Grant]
 * 7/17 -- Canceled
 * 7/3 -- Canceled
