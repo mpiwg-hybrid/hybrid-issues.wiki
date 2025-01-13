@@ -50,6 +50,15 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
       - Memory allocation kind in MPI allocators (e.g. MPI_Win_allocate, MPI_Alloc_mem, etc.)
 1. Asynchronous operations [#585](https://github.com/mpi-forum/mpi-issues/issues/585)
 
+## 2025 Meeting Schedule
+
+* 1/15 -- [#858](https://github.com/mpi-forum/mpi-issues/issues/858) (Joachim)
+* 1/29
+* 2/12
+* 2/26
+* 3/12
+* 3/26
+
 ## 2024 Meeting Schedule
 
 * 12/25 -- Canceled
@@ -67,7 +76,6 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 * 7/3 -- Canceled
 * 6/19 -- US Juneteenth Holiday
 * 6/5 -- Open
-
 * 3/27 -- Application use case for device-side continuations (Joachim Jenke)
 * 3/20 -- MPI Forum Meeting in Chicago
 * 3/13 -- Continuations (Joseph Schuchart)
