@@ -51,7 +51,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 ## 2025 Meeting Schedule
 
 * 1/15 -- [#858](https://github.com/mpi-forum/mpi-issues/issues/858) (Joachim, Joseph; [Slides](https://github.com/user-attachments/files/18444833/WaitStart.pdf))
-* 1/29
+* 1/29 -- Continue topic from last meeting
 * 2/12
 * 2/26
 * 3/12
