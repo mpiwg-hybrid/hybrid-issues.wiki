@@ -52,8 +52,8 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 * 1/15 -- [#858](https://github.com/mpi-forum/mpi-issues/issues/858) (Joachim, Joseph; [Slides](https://github.com/user-attachments/files/18444833/WaitStart.pdf))
 * 1/29 -- Continue topic from last meeting
-* 2/12
-* 2/26
+* 2/12 -- Canceled
+* 2/26 -- Threading Cont'd (Joachim and Joseph)
 * 3/12
 * 3/26
 
