@@ -50,6 +50,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 
 ## 2025 Meeting Schedule
 
+* 7/23 -- FAM Memory Allocation Kind (Sayan Ghosh)
 * 6/25 -- Stream-triggered Operations for MPI-5.x (Tony and Patrick)
 * March - June -- Break
 * 2/26 -- Threading Cont'd (Joachim and Joseph)
