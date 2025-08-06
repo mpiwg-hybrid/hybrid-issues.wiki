@@ -15,6 +15,7 @@ Investigate improved compatibility/efficiency for multithreaded MPI communicatio
 ## Chairs
 
  * James Dinan -- jdinan (at) nvidia (dot) com
+ * Joseph Schuchart -- joseph (dot) schuchart (at) stonybrook (dot) edu
 
 ## Mailing List
 
