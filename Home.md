@@ -38,6 +38,7 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
     - Partitioned communication buffer preparation (shared with Persistence WG) [#264](https://github.com/mpi-forum/mpi-standard/pull/264)
 1. File IO from GPUs (Edgar, topic shared with File IO WG)
 1. Accelerator Synchronous MPI Operations [#11](https://github.com/mpiwg-hybrid/hybrid-issues/issues/11) (Need someone to drive)
+1. Multi-accelerator collectives, potentially reviving [MPI endpoints](https://dl.acm.org/doi/abs/10.1177/1094342014548772).
 
 ## Backlog
 
