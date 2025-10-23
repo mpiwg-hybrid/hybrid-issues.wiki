@@ -51,7 +51,8 @@ Meeting details and recordings are available [here](https://github.com/mpiwg-hyb
 1. Asynchronous operations [#585](https://github.com/mpi-forum/mpi-issues/issues/585)
 
 ## 2025 Meeting Schedule
-
+* 12/3 -- cMPI presentation (Jongryool Kim)
+* 10/15 -- Stream-triggered operations (Patrick), endpoint redux (Joseph)
 * 7/23 -- FAM Memory Allocation Kind (Sayan Ghosh)
 * 6/25 -- Stream-triggered Operations for MPI-5.x (Tony and Patrick [slides](https://github.com/user-attachments/files/20910255/Two-Sided.MPI.Stream.Triggereing.pptx))
 * March - June -- Break
